@@ -6,7 +6,7 @@ app = FastAPI()
 # Allow requests from anywhere (CORS)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # later replace "*" with your Vercel URL
+    allow_origins=["*"],  # later replace "*" with your frontend URL
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
